@@ -29,13 +29,16 @@ agent — not just the conversation. That fixes it almost every time.
 
 ## 2 · Tell it what you're making
 
-`CLAUDE.md` is already here with the rules and the routing table filled in. The top three lines
-are blank because only you know the answers.
+`CLAUDE.md` is already here with the rules and the routing table filled in — and `AGENTS.md` is
+an identical copy of it, so tools that look for that name instead get the same map. The top three
+lines are blank because only you know the answers.
 
 ```text
 Read CLAUDE.md. Then interview me — ask me questions until you can fill in the three blanks at
 the top: what the game is in one sentence, who plays it and on what, and what we're working on
 right now. Fill them in, keep them short, and show me the diff.
+
+AGENTS.md is an identical twin of CLAUDE.md — make the same edit in both.
 
 Then tell me where you'd file "the player's save data got wiped" — I want to check the map
 actually works.
@@ -90,7 +93,8 @@ your economy before you build it.
 ## 5 · Learn the loop, and you're done here
 
 From now on, this is the whole job. Open `02-build/FEEDBACK.md`, play with it on screen, and
-write down what's wrong **while** you play — don't stop to send.
+write down what's wrong **while** you play — don't stop to send. Scruffy bullets are the correct
+format. Don't number them, don't date them, don't tidy them.
 
 Then one message:
 
@@ -98,9 +102,11 @@ Then one message:
 Read FEEDBACK, iterate.
 ```
 
-That's it. `CLAUDE.md` already tells your agent what that means: work the file top to bottom,
-tick each item, ask instead of guessing, then log the round to `TIMELINE.md` and wipe the
-whiteboard clean for next time.
+That's it. `CLAUDE.md` / `AGENTS.md` already tells your agent what that means: work the `open`
+items in order, turn each of your bullets into a numbered item with a status and a date, say in
+one line what it actually did, ask a question instead of guessing, and log the round to
+`TIMELINE.md`. Nothing gets deleted — items just move from `open` to `done` to `verified`, so
+you can still find and cite a note you made months ago.
 
 Then play again. That's the rest of the project.
 

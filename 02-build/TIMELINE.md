@@ -1,23 +1,28 @@
 # Timeline
 
 > **Append-only. Newest at the top. Nothing is ever deleted or edited.** One entry per feedback
-> round or working session. This is the project's memory — it's what makes next month easier
-> instead of harder, and it's what your patch notes get written from.
+> round or working session.
 >
-> Before appending, read back over the last few entries. If the same kind of fix keeps
-> reappearing, say so and propose a rule or a system instead of fixing it a fourth time.
-> (See "Reading the log" in `CLAUDE.md`.)
+> This is the narrative half of the loop: `FEEDBACK.md` holds the items and where each one
+> stands, this holds **what happened, when, and what we learned.** Cite item IDs (`F-014`) so
+> the two files point at each other.
+>
+> It's also the project's memory, and it earns its keep twice — your patch notes get written
+> from it, and it's where repeated work becomes visible. Before appending, read back over the
+> last few rounds. If the same fix keeps reappearing, say so and propose a rule or a system
+> instead of fixing it a fourth time. (See "Reading the log" in `CLAUDE.md` / `AGENTS.md`.)
 
 **Entry shape** — copy this, newest at the top:
 
 ```markdown
 ## YYYY-MM-DD — round N
-**Changed:** what actually changed, in plain terms, grouped by what a player would notice.
-**Learned:** anything worth keeping — a limit we hit, a thing that turned out to be wrong,
-a decision and why.
-**Open:** anything left unticked in FEEDBACK.md and why.
+**Worked:** `F-014` `F-016` `F-017` — one line each, in plain terms, grouped by what a
+player would notice.
+**Open:** `F-015` — waiting on me, and what for.
+**Learned:** anything worth keeping — a limit we hit, something that turned out to be
+wrong, a decision and why.
 **Pattern?:** only if you spotted one — the same fix three times, a manual step worth
-automating, a rule that should be in CLAUDE.md.
+automating, a rule that should be in CLAUDE.md. Cite the IDs that show it.
 ```
 
 ---

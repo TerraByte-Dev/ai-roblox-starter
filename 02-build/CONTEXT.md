@@ -15,13 +15,19 @@ The record of making the thing.
 
 | File | Job |
 |---|---|
-| `FEEDBACK.md` | the whiteboard — one round of notes, wiped every round. Never a history. |
-| `TIMELINE.md` | the log — append-only, newest at top, nothing ever deleted. |
+| `FEEDBACK.md` | the item ledger — every note ever raised, each with an ID, a status and a date. Nothing deleted. |
+| `TIMELINE.md` | the narrative log — what happened each round, append-only, newest at top. |
 | `prompts.md` | your own prompts that worked. Grows into the most useful file you own. |
 | `src/` | optional — a readable copy of the code, exported from Studio. |
 
-Keeping the whiteboard and the log apart is the whole trick. A whiteboard nobody erases becomes
-a pile you stop opening. A log people keep editing stops being something you can trust.
+**Two files, two questions.** `FEEDBACK.md` answers *"what did I ask for, and where does it
+stand?"* — item by item, and an item never disappears, it only changes status. `TIMELINE.md`
+answers *"what happened, and what did we learn?"* — one entry per round, never edited.
+
+Keeping them apart is what stops either from rotting. Items get IDs so a note from three months
+ago is still citable; the log stays append-only so it's still trustworthy. And because nothing
+gets wiped, the ledger is also the record of what you keep asking for — which is exactly how a
+missing rule or a missing system becomes visible.
 
 ## What doesn't belong here
 
@@ -31,8 +37,9 @@ a pile you stop opening. A log people keep editing stops being something you can
 
 ## How to use it
 
-**Play with `FEEDBACK.md` open.** Write as you go, don't stop to send, then one message:
-"Read FEEDBACK, iterate." The contract for what that means is in `CLAUDE.md`.
+**Play with `FEEDBACK.md` open.** Write scruffy bullets as you go — no IDs, no dates, don't stop
+to send. Then one message: "Read FEEDBACK, iterate." Your agent adds the IDs and statuses; the
+contract for what that means is in `CLAUDE.md` / `AGENTS.md`.
 
 **Never accept "it works."** Ask what you should *see*. When an agent runs something in Studio,
 the reply tells you the message arrived — it says nothing about whether the code was happy. An

@@ -2,22 +2,27 @@
 
 **A blank project folder that makes your AI good at your Roblox game.**
 
-Nine folders and files, all short, all empty. Point an AI coding agent at this folder and it
-knows where your game's design lives, where to write down what it built, and how you like to
-work — before you've explained anything.
+Four folders and a dozen short markdown files, nearly all of them empty. Point an AI coding agent
+at this folder and it knows where your game's design lives, where to write down what it built,
+and how you like to work — before you've explained anything.
+
+Works with **any** agent that can use tools — Claude Code, Codex, opencode, Cursor. The map is
+written to both `CLAUDE.md` and `AGENTS.md`, so whichever filename your tool looks for, it finds
+the whole thing.
 
 You don't need to code. You describe what you want, press Play, and say what's wrong. This
 folder is the part that makes that loop survive past week one.
 
 ```
-├── CLAUDE.md            the map. Your agent reads this every session.
+├── CLAUDE.md ┐          the map. Your agent reads this every session.
+├── AGENTS.md ┘          identical twin, for tools that look for this name instead.
 ├── START-HERE.md        your first session, in five copy-paste prompts.
 │
 ├── 01-design/           what the game is meant to be
 │   └── GAME.md            the design doc
 ├── 02-build/            what we built, what broke, what we learned
-│   ├── FEEDBACK.md        ← the whiteboard. This is the one you'll live in.
-│   ├── TIMELINE.md        ← the log. Append-only, newest at top.
+│   ├── FEEDBACK.md        ← the ledger. Every note, with a status. You'll live in this one.
+│   ├── TIMELINE.md        ← the log. What happened each round. Append-only.
 │   └── prompts.md         your own prompts that worked
 ├── 03-assets/           every model, image and sound, by ID
 │   ├── assets.md          the ledger
@@ -63,25 +68,34 @@ Then send **one message**:
 Read FEEDBACK, iterate.
 ```
 
-Your agent already knows what that means, because `CLAUDE.md` tells it: work the file top to
-bottom, tick each item off with what it did, leave anything unclear unticked with a question
-instead of guessing, and touch nothing that isn't in the file. When you confirm it plays, it
-appends a dated summary to `TIMELINE.md` and wipes the whiteboard clean for the next round.
+Your agent already knows what that means, because `CLAUDE.md` / `AGENTS.md` tells it: work the
+`open` items in order, give each of your scruffy bullets an **ID, a status and a date**, say in
+one line what it actually did, ask a question instead of guessing, and log the round to
+`TIMELINE.md` citing the IDs it moved. You write notes; it makes them addressable.
+
+**Nothing is ever wiped or deleted.** Items change status — `open` → `done` → `verified` — so a
+note you made three months ago is still findable and still citable.
+
+| Status | Means |
+|---|---|
+| `open` | raised, not done yet. The work queue. |
+| `done` | changed, waiting for you to play it |
+| `verified` | you played it, it's right |
+| `question` | needs your answer — deliberately not guessed at |
+| `cut` | decided against, with the reason kept |
 
 Three files, three different jobs, and none of them rot:
 
-| File | What it is | Lifespan |
+| File | Answers | Lifespan |
 |---|---|---|
-| `FEEDBACK.md` | a whiteboard — one round of notes | wiped every round |
-| `TIMELINE.md` | the log — every round, dated | forever, append-only |
-| `PATCHNOTES.md` | the same story, written for players | forever, per release |
+| `FEEDBACK.md` | what did I ask for, and where does it stand? | forever, status changes |
+| `TIMELINE.md` | what happened, and what did we learn? | forever, append-only |
+| `PATCHNOTES.md` | what will a player notice? | forever, per release |
 
-A whiteboard nobody erases becomes a pile you stop opening. A log people keep editing stops being
-something you can trust. Keeping them apart is the whole trick.
-
-**And the log earns its keep twice.** Your patch notes get written *from* it, for free. And when
-the same fix shows up in it three rounds running, that's not a fix — that's a missing rule or a
-missing system, and your agent is told to say so.
+**That's the part that pays you back.** Your patch notes get written *from* the log, for free.
+And because the ledger keeps everything, the third time the same fix shows up it's visible — and
+your agent is told to stop and say *that's a missing rule or a missing system*, not to fix it a
+fourth time.
 
 ## Why bother with folders at all
 
@@ -95,7 +109,8 @@ assistant who forgets you every morning and one who's been on the project since 
 
 Two rules keep it working:
 
-- **Keep `CLAUDE.md` under a page.** A rule buried on page four is a wish.
+- **Keep the map short.** A rule buried on page four is a wish. And keep `CLAUDE.md` and
+  `AGENTS.md` identical — edit one, edit the other.
 - **When something has no home, add a row to the routing table.** A folder your agent doesn't
   know about is one it won't use, and you end up with an orderly cupboard nobody opens.
 
