@@ -7,6 +7,10 @@ You need: **Roblox Studio** open with your game, an **AI coding agent** started 
 folder, and the **Roblox Studio MCP** installed (a program on your machine plus a plugin inside
 Studio — both have to be running).
 
+*Stuck on any of that, or want the reasoning behind these five prompts? It's all in the free
+guide, **Building a Roblox Game With AI** — [terrabyte.page](https://terrabyte.page) for the
+newest, [terrabytesolutions.com/guides](https://terrabytesolutions.com/guides/) for all of them.*
+
 ---
 
 ## 1 · Prove the bridge is alive

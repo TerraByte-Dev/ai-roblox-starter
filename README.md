@@ -29,6 +29,16 @@ folder is the part that makes that loop survive past week one.
 
 Every folder has a `CONTEXT.md` saying what belongs in it and what doesn't.
 
+> ### 📕 There's a free guide that teaches the whole method
+>
+> **Building a Roblox Game With AI** — how to go from a misspelled one-line idea to a published
+> game without writing the code. This repo is the folder that guide tells you to make.
+>
+> **Newest guides → [terrabyte.page](https://terrabyte.page)**
+> **Every guide → [terrabytesolutions.com/guides](https://terrabytesolutions.com/guides/)**
+>
+> Free, no email required. The repo works on its own, but the guide is where the *why* lives.
+
 ## Get going
 
 1. **Use this template** (green button, top right) or just download the folder.
@@ -106,6 +116,10 @@ does the work.
 Built out of shipping **ShellShift**, a tactical shooter live on Roblox under **TerraByteStudios**
 — the swap, the buy phase, a hundred-plus camos, all made this way without writing the code.
 
-The full method is the field guide, **Building a Roblox Game With AI**.
-Come show me what you make: [discord.gg/p9TVXqfjxD](https://discord.gg/p9TVXqfjxD) ·
-**@terrabyte.dev** · [terrabytesolutions.com](https://terrabytesolutions.com)
+**The guide:** *Building a Roblox Game With AI* — free at
+[terrabyte.page](https://terrabyte.page) (newest) or
+[terrabytesolutions.com/guides](https://terrabytesolutions.com/guides/) (all of them).
+
+**Come show me what you make** — broken first attempts are my favourite thing in there:
+[discord.gg/p9TVXqfjxD](https://discord.gg/p9TVXqfjxD) · **@terrabyte.dev** ·
+[terrabytesolutions.com](https://terrabytesolutions.com)
