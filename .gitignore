@@ -1,0 +1,28 @@
+# Roblox place files — big, binary, and Roblox already stores the real one.
+# Publish to Roblox instead of committing these. Delete these lines if you'd rather keep them.
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm
+*.rbxmx
+
+# Raw asset source files. The IDs in 03-assets/assets.md are what your game actually uses.
+# Keep the originals somewhere, just not necessarily here.
+*.blend
+*.blend1
+*.fbx
+*.glb
+*.wav
+*.mp3
+*.psd
+
+# Agent scratch / local settings
+.claude/settings.local.json
+.env
+.env.local
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
