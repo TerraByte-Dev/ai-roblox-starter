@@ -136,5 +136,5 @@ Built out of shipping **ShellShift**, a tactical shooter live on Roblox under **
 [terrabytesolutions.com/guides](https://terrabytesolutions.com/guides/) (all of them).
 
 **Come show me what you make** — broken first attempts are my favourite thing in there:
-[discord.gg/p9TVXqfjxD](https://discord.gg/p9TVXqfjxD) · **@terrabyte.dev** ·
+[discord.gg/MXBYHMpWk8](https://discord.gg/MXBYHMpWk8) · **@terrabyte.dev** ·
 [terrabytesolutions.com](https://terrabytesolutions.com)
